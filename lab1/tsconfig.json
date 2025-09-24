@@ -1,0 +1,32 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // Target/Module
+    "target": "ES2022",
+    "module": "commonjs",
+"moduleResolution": "node10",
+
+    // Paths
+    "rootDir": "src",
+    "outDir": "dist",
+
+    // Typing & ergonomics
+    "strict": true,
+    "esModuleInterop": true,
+    "types": ["node"],
+    "verbatimModuleSyntax": false,
+
+    // Outputs (опційно)
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Додаткові корисні (не обов’язково)
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // Прискорення
+    "skipLibCheck": true
+  },
+  "include": ["src"]
+}
